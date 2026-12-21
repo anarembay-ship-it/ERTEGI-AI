@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERTEGI AI | Ертегілер әлемі</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">📖 ERTEGI AI</div>
+
+        <nav class="navigation">
+            <button data-page="home">🏠 Басты бет</button>
+            <button data-page="tales">📚 Ертегілер</button>
+            <button data-page="games">🎮 Ойындар</button>
+            <button data-page="achievements">⭐ Жетістіктер</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <span class="tag">3–6 жасқа арналған</span>
+
+                    <h1>Ертегілер әлеміне қош келдің!</h1>
+
+                    <p>
+                        Қазақ халық ертегілерін бірге оқиық,
+                        тыңдайық және қызықты ойындар ойнайық!
+                    </p>
+
+                    <button class="main-btn" data-page="tales">
+                        Ертегілерді ашу ✨
+                    </button>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/hero.png"
+                         alt="Қазақы ертегілер әлемі">
+                </div>
+            </div>
+        </section>
+
+        <section id="tales" class="page">
+            <h2>📚 Ертегілер әлемі</h2>
+            <p>Өзіңе ұнаған ертегіні таңда!</p>
+            <div id="tale-list" class="tale-grid"></div>
+        </section>
+
+        <section id="reader" class="page">
+            <button data-page="tales">← Артқа</button>
+            <div id="tale-content"></div>
+        </section>
+
+        <section id="games" class="page">
+            <h2>🎮 Танымдық ойындар</h2>
+            <div id="game-content"></div>
+        </section>
+
+        <section id="achievements" class="page">
+            <h2>⭐ Менің жетістіктерім</h2>
+            <div id="achievement-content"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ERTEGI AI — Қазақша ертегілер әлемі</p>
+    </footer>
+
+<!-- ERTEGI AI көмекшісі -->
+<div id="ai-assistant">
+    <button id="ai-toggle" aria-label="AI көмекшісін ашу">
+        <img src="images/ai-uky.png" alt="Ертегіші AI үкісі">
+        <span>Көмекші</span>
+    </button>
+
+    <div id="ai-chat" class="ai-chat hidden">
+        <div class="ai-chat-header">
+            <strong>🦉 Ертегіші AI</strong>
+            <button id="ai-close">✕</button>
+        </div>
+
+        <div id="ai-messages" class="ai-messages">
+            <div class="ai-message">
+                Сәлем, кішкентай досым! Мен саған ертегілер әлемін
+                зерттеуге көмектесемін. Қандай көмек керек?
+            </div>
+        </div>
+
+        <div class="ai-quick-actions">
+            <button>📖 Ертегіні түсіндір</button>
+            <button>🦊 Кейіпкерді таны</button>
+            <button>🧩 Жұмбақ жасыр</button>
+            <button>🎮 Ойынды түсіндір</button>
+        </div>
+
+        <div class="ai-input-area">
+            <input id="ai-input" type="text"
+                placeholder="Сұрағыңды жаз...">
+            <button id="ai-send">➤</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
