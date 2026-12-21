@@ -39,7 +39,7 @@ const tales = [
     {
         id: 1,
         title: "Бауырсақ",
-        image: "images/bauyrsak.png",
+        image: "bauyrsak.png",
         audio: [
     "audio/bauyrsak-1.mp3",
     "audio/bauyrsak-2.mp3",
@@ -83,7 +83,7 @@ const tales = [
     {
         id: 2,
         title: "Мақта қыз бен мысық",
-        image: "images/makta-kyz.png",
+        image: "makta-kyz.png",
         audio: [
     "audio/makta-kyz-1.mp3",
     "audio/makta-kyz-2.mp3",
@@ -131,7 +131,7 @@ const tales = [
     {
         id: 3,
         title: "Алдар көсе мен сараң бай",
-        image: "images/aldar-kose.png",
+        image: "aldar-kose.png",
         audio: [
     "audio/aldar-kose-1.mp3",
     "audio/aldar-kose-2.mp3",
@@ -169,7 +169,7 @@ const tales = [
     {
         id: 4,
         title: "Түлкі мен тырна",
-        image: "images/tulki-tyrna.png",
+        image: "tulki-tyrna.png",
         audio: [
     "audio/tulki-tyrna-1.mp3",
     "audio/tulki-tyrna-2.mp3",
@@ -845,7 +845,7 @@ function renderGameMenu() {
 
         </div>
     `;
-}
+}ы
 
 
 // «ЕРТЕГІНІ ҚҰРАСТЫР» ОЙЫНЫ
@@ -1235,7 +1235,7 @@ tales.push(
     {
         id: 5,
         title: "Шалқан",
-        image: "images/shalkan.png",
+        image: "shalkan.png",
         age: "3–6 жас",
 
         audio: [
@@ -1281,7 +1281,7 @@ tales.push(
     {
         id: 6,
         title: "Ақылды етікші",
-        image: "images/akyldy-etikshi.png",
+        image: "akyldy-etikshi.png",
         age: "4–6 жас",
 
         audio: [
@@ -1329,7 +1329,7 @@ tales.push(
     {
         id: 7,
         title: "Жыл басына таласқан хайуанаттар",
-        image: "images/zhyl-bassyna-talaskan.png",
+        image: "zhyl-bassyna-talaskan.png",
         age: "4–6 жас",
 
         audio: [
@@ -1371,7 +1371,7 @@ tales.push(
     {
         id: 8,
         title: "Арыстан мен тышқан",
-        image: "images/arystan-men-tyshkan.png",
+        image: "arystan-men-tyshkan.png",
         age: "3–6 жас",
 
         audio: [
